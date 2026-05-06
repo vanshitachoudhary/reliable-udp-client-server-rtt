@@ -1,0 +1,29 @@
+Server started...
+
+Sent     : R 00001 18:08:32:368
+Received : ACK R 00001 18:08:32:370
+RTT      : 0.723 ms
+
+Sent     : R 00002 18:08:35:371
+Received : ACK R 00002 18:08:35:371
+RTT      : 0.629 ms
+
+Sent     : R 00003 18:08:38:374
+Received : ACK R 00003 18:08:38:374
+RTT      : 0.526 ms
+
+Sent     : R 00004 18:08:41:375
+Received : ACK R 00004 18:08:41:376
+RTT      : 0.803 ms
+
+Sent     : R 00005 18:08:44:378
+Received : ACK R 00005 18:08:44:379
+RTT      : 0.698 ms
+
+Sent     : E 00006 18:08:44:380
+Received : ACK E 00006 18:08:44:380
+
+All RTT values: [0.723, 0.629, 0.526, 0.803, 0.698]
+Average RTT: 0.676 ms
+
+Server exiting...
